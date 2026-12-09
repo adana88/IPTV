@@ -1202,8 +1202,14 @@ https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-
 
 #EXTINF:-1 tvg-id="TVS+" tvg-logo="https://i.imgur.com/WVjuPJ8.png" group-title="MALAYSIA CHANNEL",TVS+
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/9e/FixedRTMklik2021.png" group-title="MALAYSIA CHANNEL", RTM KLIK
+#EXTINF:-1 tvg-logo="https://7d8zpfv0fh.tenbytecdn.com/web-assets/images/channels/8c00c624-d7aa-4828-8abe-b0665ebf5772/logo.png" group-title="MALAYSIA CHANNEL", RTM KLIK
 https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/endahe/logo/refs/heads/main/selangor.png" group-title="MALAYSIA CHANNEL",SELANGOR TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0 AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
+https://dedm91s0p00ib.cloudfront.net/smil:selangor/index.m3u8
+
+https://7d8zpfv0fh.tenbytecdn.com/web-assets/images/channels/8c00c624-d7aa-4828-8abe-b0665ebf5772/logo.png
 
 
 <============================================================= OLAHRAGA =========================================================================================>
