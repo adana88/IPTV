@@ -513,7 +513,7 @@ https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv_high.m3u8
 https://dutatv.siar.us/dutatv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/Logo_TV_Parlemen.png" group-title="NASIONAL CHANNEL",TVP PARLEMEN
-https://wowza1.dpr.go.id/hls/live/tvr/main_stream.m3u8?session=ddc7dd26-230b-4dbe-8cd7-faa9db265fe1
+https://wowza1.dpr.go.id/hls/live/live2/main_stream.m3u8?session=dc7a4c3f-610f-4893-ba0b-317583aaba8b
 
 #EXTINF:-1 tvg-id="SindoNews" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://i.imgur.com/fwVp38d.png" group-title="NASIONAL CHANNEL",SINDONEWS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
