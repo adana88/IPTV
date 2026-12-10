@@ -995,7 +995,7 @@ https://lingkartv.my.id/hls/lingkartv.m3u8?checkedby:iptvcat.com
 https://dsgtq5sngxkde.cloudfront.net/balitv/index.m3u8
 
 #EXTINF:-1 group-title="LOKAL INDONESIA CHANNEL" tvg-url="https://bit.ly/JejeVisionEPG" tvg-logo="https://i.imgur.com/6xfC9x9.png",JITV JOGJA
-https://jitv.jogjaprov.go.id/tv/stream/chunklist_w266673389.m3u8
+https://jitv.jogjaprov.go.id/tv/stream/playlist.m3u8
 
 #KODIPROP:inputstream=inputstream.ffmpegdirect
 #KODIPROP:mimetype=application/x-mpegURL
