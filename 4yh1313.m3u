@@ -230,6 +230,11 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/21ilsertww/
 #EXTINF:-1 channel-id="6368e15a51e9560007c592ed" tvg-id="6368e15a51e9560007c592ed" tvg-chno="75" tvg-name="OUTflix Movies" tvg-logo="https://i.imgur.com/C4gs8S4.png" group-title="PREMIUM MOVIE",OUTFLIX MOVIES
 https://jmp2.uk/plu-6368e15a51e9560007c592ed.m3u8
 
+#EXTINF:-1 tvg-id="LifetimeAsia.us@SD" tvg-url="https://github.com/apistech/project/raw/refs/heads/main/epgs/guide.xml.gz" tvg-logo="https://1000logos.net/wp-content/uploads/2025/07/Lifetime-Logo.png" group-title="PREMIUM MOVIE",LIFETIME
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/lifetime/512.m3u8
+
 #EXTINF:-1 group-title="PREMIUM MOVIE" tvg-logo="https://i.imgur.com/WIDBd9W.png",MOVIES NEWS
 
 ======================================== Premium Movie Asia ================================================================
