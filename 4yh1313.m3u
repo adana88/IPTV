@@ -826,6 +826,10 @@ http://202.150.161.117:8000/play/AlBahjahTV|User-Agent=Mozilla/5.0 (Windows NT 1
 https://flv.intechmedia.net/live/ch9.m3u8|User-Agent=YouTV/1.7.15-prod.release+b793db87 ExoPlayerLib/2.19.1
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/eiie4Eb.png" group-title="RELIGI | ISLAM CHANNEL",MEDS TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Firefox/101.0 Safari/537.36 Edg/111.0.1661.43
+#https://triwied.serv00.net/live/ytlive.m3u8?id=nOzPwl1CTVs
+#https://rocket-tv.online/redtube/randomyt.m3u8?id=UCem4zrffr93cp-o8cOPDhdQ
+https://cilok99.serv00.net/ythls/xxxx.py/play.m3u8?id=UCem4zrffr93cp-o8cOPDhdQ
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Dqg7rme.png" group-title="RELIGI | ISLAM CHANNEL",MUADZ TV
 https://flv.intechmedia.net/live/ch5.m3u8|User-Agent=YouTV/1.7.15-prod.release+b793db87 ExoPlayerLib/2.19.1
